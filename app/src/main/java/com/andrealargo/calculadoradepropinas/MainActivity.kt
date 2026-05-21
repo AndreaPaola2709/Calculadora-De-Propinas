@@ -67,15 +67,6 @@ fun CalculadoraDePropinas(){
 
     ){
 
-        //Text = mostrar textos en pantalla
-        //text = texto que se indicara
-        //Text = mostrar textos en pantalla
-        //text = texto que se indicara
-        //Text = mostrar textos en pantalla
-        //text = texto que se indicara
-        //Text = mostrar textos en pantalla
-        //text = texto que se indicara
-
         Text(
             text = "Calculadora de Propinas",
             fontSize = 24.sp //sp scale independent pixels, unidad de medida adaptable
